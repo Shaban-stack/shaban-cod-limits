@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,10 +88,18 @@ Yes. Use the `shaban_cod_limits_is_blocked` filter. It receives the result, the 
 
 == Changelog ==
 
+= 1.0.1 =
+* Security: hardened output handling and requests.
+* Tested up to WordPress 7.1.
+* Added the full GPL-2.0 license file.
+
 = 1.0.0 =
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Maintenance and security hardening release. Recommended update.
 
 = 1.0.0 =
 First release.
