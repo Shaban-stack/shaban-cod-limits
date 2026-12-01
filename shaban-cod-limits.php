@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Shaban COD Limits
  * Description:       Hide Cash on delivery (or any payment method) above a set order value, for the whole store or only for selected products and categories. Managed from a simple dashboard under WooCommerce.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Shaban
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SHABAN_COD_LIMITS_VERSION', '1.0.0' );
+define( 'SHABAN_COD_LIMITS_VERSION', '1.0.1' );
 define( 'SHABAN_COD_LIMITS_FILE', __FILE__ );
 define( 'SHABAN_COD_LIMITS_PATH', plugin_dir_path( __FILE__ ) );
 define( 'SHABAN_COD_LIMITS_URL', plugin_dir_url( __FILE__ ) );
