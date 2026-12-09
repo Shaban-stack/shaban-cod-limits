@@ -92,7 +92,10 @@ jobs:
           wp plugin install woocommerce --version="$DEP_VERSION" --activate --path="$WP_DIR"
           mkdir -p "$WP_DIR/wp-content/plugins/shaban-cod-limits"
           rsync -a --exclude-from=.distignore ./ "$WP_DIR/wp-content/plugins/shaban-cod-limits/"
-          wp plugin activate shaban-cod-limits --path="$WP_DIR"
+          wp plugin activate shaban-cod-limits --path="$WP_DIR" --debug 2>&1 | tail -n 60 || true
+          echo "--- plugins after activation"
+          wp plugin list --path="$WP_DIR" --fields=name,status,version
+          wp option get active_plugins --format=json --path="$WP_DIR"
           echo "WordPress $(wp core version --path="$WP_DIR"), WooCommerce $DEP_VERSION, PHP $(php -r 'echo PHP_VERSION;')"
 
       - name: Start a web server
