@@ -59,6 +59,23 @@ function shaban_cod_limits_missing_wc_notice() {
 	echo '</p></div>';
 }
 
+/**
+ * Add a "Rate this plugin" link to this plugin's row on the Plugins screen.
+ *
+ * Registered outside the WooCommerce check so the link shows even when WooCommerce is inactive.
+ *
+ * @param string[] $links Links shown under the plugin description.
+ * @param string   $file  Plugin file path relative to the plugins folder.
+ * @return string[]
+ */
+function shaban_cod_limits_row_meta( $links, $file ) {
+	if ( plugin_basename( SHABAN_COD_LIMITS_FILE ) === $file ) {
+		$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/shaban-cod-limits/reviews/#new-post' ) . '" target="_blank" rel="noopener">' . esc_html__( 'Rate this plugin', 'shaban-cod-limits' ) . ' <span style="color:#ffb900" aria-hidden="true">★★★★★</span></a>';
+	}
+	return $links;
+}
+add_filter( 'plugin_row_meta', 'shaban_cod_limits_row_meta', 10, 2 );
+
 add_action(
 	'plugins_loaded',
 	function () {
