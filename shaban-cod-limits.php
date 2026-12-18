@@ -11,7 +11,7 @@
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
  * WC requires at least: 6.0
- * WC tested up to: 11.3
+ * WC tested up to: 11.4
  *
  * @package ShabanCodLimits
  */
