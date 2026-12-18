@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,6 +88,9 @@ Yes. Use the `shaban_cod_limits_is_blocked` filter. It receives the result, the 
 
 == Changelog ==
 
+= 1.0.3 =
+* Tested up to WooCommerce 11.4.
+
 = 1.0.2 =
 * New: a "Rate this plugin" link on the Plugins screen.
 * Tested up to WordPress 7.2 and WooCommerce 11.3.
@@ -101,6 +104,9 @@ Yes. Use the `shaban_cod_limits_is_blocked` filter. It receives the result, the 
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Compatibility update: tested with WooCommerce 11.4.
 
 = 1.0.2 =
 Small update: adds a Rate this plugin link. Tested with WordPress 7.2 and WooCommerce 11.3.
